@@ -1,3 +1,6 @@
+**Owner This Mod Is Russian!!!**
+**Владелец Проекта Русский!!!**
+
 **Русский**
 # NEBULA Ultimate v1.0.0
 
